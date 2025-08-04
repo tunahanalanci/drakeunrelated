@@ -7,28 +7,28 @@ import { Images } from "@/components/Images";
 const arrows: ArrowProps[] = [
   {
     direction: "left",
-    text: "Enter Bedroom",
+    text: "Creative Space",
     href: "/rooms/bedroom",
     directionPercentage: 44,
     top: 14,
   },
   {
     direction: "left",
-    text: "Enter Studio",
+    text: "Design Studio",
     href: "/rooms/bedroom",
     directionPercentage: 29,
     top: 75,
   },
   {
     direction: "right",
-    text: "Enter Lounge",
+    text: "Meeting Room",
     href: "/rooms/bedroom",
     directionPercentage: 25,
     top: 21,
   },
   {
     direction: "right",
-    text: "Enter El Chico Studios",
+    text: "Development Lab",
     href: "/rooms/bedroom",
     directionPercentage: 15,
     top: 50,
@@ -37,14 +37,14 @@ const arrows: ArrowProps[] = [
 
 const circles: PulsingCircleProps[] = [
   {
-    href: "/products/jeep",
-    text: "White Jeep",
+    href: "/portfolio/project-1",
+    text: "Featured Project",
     top: 53,
     left: 54,
   },
   {
-    href: "/products/jeep",
-    text: "Black Jeep",
+    href: "/portfolio/project-2",
+    text: "Latest Work",
     top: 80,
     left: 78.5,
   },

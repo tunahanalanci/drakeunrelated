@@ -1,10 +1,10 @@
-# Drake Unrelated
+# Archura Studio
 
-My attempt at recreating https://drakerelated.com/ using NextJS and TailwindCSS.
+Modern web studio built with NextJS and TailwindCSS.
 
-This version can be found over at https://drakeunrelated.vercel.app/
+A creative digital studio focused on innovative web experiences.
 
-Obviously, all copyright belong to their respective owners.
+© 2024 Archura Studio. All rights reserved.
 
 ### TODO
 

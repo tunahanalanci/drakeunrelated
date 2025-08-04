@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Drake Unrelated - The Unofficial Website of Drake ",
-  description: "A quickly put together copy of drakerelated.com",
+  title: "Archura Studio - Creative Digital Studio",
+  description: "Modern web studio focused on innovative digital experiences and creative solutions",
 };
 
 export default function RootLayout({
