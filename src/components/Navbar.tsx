@@ -10,15 +10,15 @@ export const Navbar = ({ hasBorderBottom }: { hasBorderBottom?: boolean }) => {
       }`}
     >
       <div className="left space-x-12">
-        <Link href="#">Albums</Link>
-        <Link href="#">Projects</Link>
-        <Link href="#">Tour</Link>
-        <Link href="/products">Shop All</Link>
+        <Link href="/portfolio">Portfolio</Link>
+        <Link href="/services">Services</Link>
+        <Link href="/about">About</Link>
+        <Link href="/contact">Contact</Link>
       </div>
       <Link href="/" className="center -ml-72">
-        Drake Unrelated
+        Archura Studio
       </Link>
-      <div className="right">Cart ( 0 ) </div>
+      <div className="right">Menu</div>
     </nav>
   );
 };
